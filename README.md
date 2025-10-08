@@ -1,4 +1,4 @@
-# terraform-demo2
+# terraform-demo2a
 Create a S3 Bucket – Implementing Variables
 ---
 #Note: navigate to “.tf” files. Open “variables.tf” , “terraform.tfvars” and update the 
